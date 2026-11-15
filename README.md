@@ -1,3 +1,4 @@
+[![DSHIO/T 10](https://dshio.org/badge/std.svg)](https://dshio.org/10/) [![deepseekbase](https://deepseekbase.com/badge/dsh-conformance.svg)](https://deepseekbase.com/plugins/dsh-conformance/)
 # DSH Conformance Results
 
 **Public submission repository for DSH plugin conformance results.**
